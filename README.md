@@ -163,15 +163,11 @@ Source datasets are provided by the City of Toronto through its Open Data portal
 
 ## Dashboard Preview
 
-![Toronto Cycling Safety Overview](assets/screenshots/map_overview.webp)
+![Toronto Cycling Safety Overview](assets/screenshots/map_overview.png)
 
-## Infrastructure Availability
+![Infrastructure Availability by Cycling Demand](assets/screenshots/infrastructure_gaps.png)
 
-![Infrastructure Availability by Cycling Demand](assets/screenshots/infrastructure_gaps.webp)
-
-## Priority Intersections
-
-![Robust Safety Priority Intersections](assets/screenshots/safety_priorities.webp)
+![Robust Safety Priority Intersections](assets/screenshots/safety_priorities.png)
 
 ## License
 
