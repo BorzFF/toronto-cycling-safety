@@ -1,0 +1,18 @@
+DEMAND_GROUP,INFRA_AVAILABILITY,LOCATION_COUNT,TOTAL_GROUP_LOCATIONS,PERCENTAGE,DEMAND_ORDER
+Low,Dedicated bike lane nearby,20,439,4.555808656036446,1
+Low,No mapped infrastructure,382,439,87.01594533029613,1
+Low,Separated infrastructure nearby,27,439,6.150341685649203,1
+Low,Shared infrastructure only,10,439,2.277904328018223,1
+Moderate,Dedicated bike lane nearby,35,440,7.954545454545454,2
+Moderate,No mapped infrastructure,338,440,76.81818181818181,2
+Moderate,Separated infrastructure nearby,48,440,10.909090909090908,2
+Moderate,Shared infrastructure only,19,440,4.318181818181818,2
+High,Dedicated bike lane nearby,58,431,13.45707656612529,3
+High,No mapped infrastructure,286,431,66.35730858468676,3
+High,Other / unclassified,4,431,0.9280742459396751,3
+High,Separated infrastructure nearby,58,431,13.45707656612529,3
+High,Shared infrastructure only,25,431,5.800464037122969,3
+Very high,Dedicated bike lane nearby,59,437,13.501144164759726,4
+Very high,No mapped infrastructure,143,437,32.723112128146454,4
+Very high,Separated infrastructure nearby,210,437,48.05491990846682,4
+Very high,Shared infrastructure only,25,437,5.720823798627003,4

@@ -1,0 +1,159 @@
+AREA_SHORT_CODE,AREA_NAME,SAMPLED_LOCATIONS,HIGH_DEMAND_LOCATIONS,INFRASTRUCTURE_GAPS,ROBUST_PRIORITIES,GAP_PERCENTAGE,ROBUST_PRIORITY_PERCENTAGE
+174,South Eglinton-Davisville,16,10,8,0,80.0,0.0
+173,North Toronto,3,1,1,0,100.0,0.0
+172,Dovercourt Village,8,7,2,0,28.57142857142857,0.0
+171,Junction-Wallace Emerson,13,7,4,0,57.14285714285714,0.0
+170,Yonge-Bay Corridor,38,37,13,4,35.13513513513514,10.81081081081081
+169,Bay-Cloverhill,10,8,4,0,50.0,0.0
+156,Bendale-Glen Andrew,17,0,0,0,,
+155,Downsview,14,0,0,0,,
+154,Oakdale-Beverley Heights,10,0,0,0,,
+153,Avondale,4,0,0,0,,
+152,East Willowdale,5,0,0,0,,
+151,Yonge-Doris,1,0,0,0,,
+150,Fenside-Parkwoods,3,0,0,0,,
+149,Parkwoods-O'Connor Hills,2,0,0,0,,
+148,East L'Amoreaux,12,0,0,0,,
+147,L'Amoreaux West,10,0,0,0,,
+146,Malvern East,15,0,0,0,,
+145,Malvern West,25,0,0,0,,
+144,Morningside Heights,13,0,0,0,,
+143,West Rouge,10,0,0,0,,
+142,Woburn North,10,0,0,0,,
+141,Golfdale-Cedarbrae-Woburn,8,0,0,0,,
+140,Guildwood,3,0,0,0,,
+139,Scarborough Village,15,0,0,0,,
+138,Eglinton East,19,0,0,0,,
+136,West Hill,16,0,0,0,,
+135,Morningside,7,0,0,0,,
+134,Highland Creek,2,0,0,0,,
+133,Centennial Scarborough,6,0,0,0,,
+130,Milliken,26,0,0,0,,
+129,Agincourt North,22,0,0,0,,
+128,Agincourt South-Malvern West,31,0,0,0,,
+126,Dorset Park,10,0,0,0,,
+125,Ionview,2,1,0,0,0.0,0.0
+124,Kennedy Park,12,0,0,0,,
+123,Cliffcrest,13,0,0,0,,
+122,Birchcliffe-Cliffside,19,2,1,0,50.0,0.0
+168,Downtown Yonge East,20,20,11,1,55.00000000000001,5.0
+167,Church-Wellesley,7,7,5,0,71.42857142857143,0.0
+166,St Lawrence-East Bayfront-The Islands,24,18,3,0,16.666666666666664,0.0
+165,Harbourfront-CityPlace,15,13,4,1,30.76923076923077,7.6923076923076925
+164,Wellington Place,24,24,9,0,37.5,0.0
+163,Fort York-Liberty Village,5,4,1,0,25.0,0.0
+162,West Queen West,13,12,4,1,33.33333333333333,8.333333333333332
+161,Humber Bay Shores,8,1,0,0,0.0,0.0
+160,Mimico-Queensway,13,1,0,0,0.0,0.0
+159,Etobicoke City Centre,22,0,0,0,,
+158,Islington,13,0,0,0,,
+157,Bendale South,9,1,0,0,0.0,0.0
+109,Caledonia-Fairbank,7,0,0,0,,
+108,Briar Hill-Belgravia,4,0,0,0,,
+107,Oakwood Village,28,1,0,0,0.0,0.0
+106,Humewood-Cedarvale,19,0,0,0,,
+105,Lawrence Park North,4,0,0,0,,
+103,Lawrence Park South,6,0,0,0,,
+102,Forest Hill North,2,0,0,0,,
+101,Forest Hill South,4,0,0,0,,
+100,Yonge-Eglinton,6,2,1,0,50.0,0.0
+099,Mount Pleasant East,11,0,0,0,,
+098,Rosedale-Moore Park,19,6,0,0,0.0,0.0
+097,Yonge-St.Clair,5,1,0,0,0.0,0.0
+096,Casa Loma,22,8,5,0,62.5,0.0
+095,Annex,28,17,8,2,47.05882352941176,11.76470588235294
+094,Wychwood,22,10,6,1,60.0,10.0
+092,Corso Italia-Davenport,18,8,8,1,100.0,12.5
+091,Weston-Pelham Park,12,2,0,0,0.0,0.0
+090,Junction Area,10,5,2,1,40.0,20.0
+121,Oakridge,14,4,4,0,100.0,0.0
+120,Clairlea-Birchmount,36,0,0,0,,
+119,Wexford/Maryvale,50,0,0,0,,
+118,Tam O'Shanter-Sullivan,21,0,0,0,,
+116,Steeles,9,0,0,0,,
+115,Mount Dennis,5,0,0,0,,
+114,Lambton Baby Point,5,1,0,0,0.0,0.0
+113,Weston,4,0,0,0,,
+112,Beechborough-Greenbrook,1,0,0,0,,
+111,Rockcliffe-Smythe,24,1,0,0,0.0,0.0
+110,Keelesdale-Eglinton West,10,0,0,0,,
+080,Palmerston-Little Italy,14,14,1,0,7.142857142857142,0.0
+079,University,8,8,0,0,0.0,0.0
+078,Kensington-Chinatown,8,8,2,2,25.0,25.0
+074,North St.James Town,4,4,0,0,0.0,0.0
+073,Moss Park,31,30,14,3,46.666666666666664,10.0
+072,Regent Park,6,6,1,0,16.666666666666664,0.0
+071,Cabbagetown-South St.James Town,6,5,1,0,20.0,0.0
+070,South Riverdale,24,18,8,1,44.44444444444444,5.555555555555555
+069,Blake-Jones,5,4,0,0,0.0,0.0
+068,North Riverdale,7,7,1,0,14.285714285714285,0.0
+067,Playter Estates-Danforth,4,1,1,0,100.0,0.0
+066,Danforth,2,0,0,0,,
+065,Greenwood-Coxwell,3,3,2,0,66.66666666666666,0.0
+064,Woodbine Corridor,4,3,0,0,0.0,0.0
+063,The Beaches,13,7,5,0,71.42857142857143,0.0
+062,East End-Danforth,4,2,0,0,0.0,0.0
+061,Taylor-Massey,6,3,0,0,0.0,0.0
+060,Woodbine-Lumsden,1,1,0,0,0.0,0.0
+059,Danforth East York,8,2,1,0,50.0,0.0
+058,Old East York,3,1,0,0,0.0,0.0
+089,Runnymede-Bloor West Village,6,2,0,0,0.0,0.0
+088,High Park North,5,3,3,0,100.0,0.0
+087,High Park-Swansea,29,12,3,0,25.0,0.0
+086,Roncesvalles,10,7,6,0,85.71428571428571,0.0
+085,South Parkdale,11,6,5,0,83.33333333333334,0.0
+084,Little Portugal,4,4,1,0,25.0,0.0
+083,Dufferin Grove,15,13,3,0,23.076923076923077,0.0
+081,Trinity-Bellwoods,7,7,4,2,57.14285714285714,28.57142857142857
+047,Don Valley Village,11,0,0,0,,
+046,Pleasant View,11,0,0,0,,
+044,Flemingdon Park,17,0,0,0,,
+043,Victoria Village,14,0,0,0,,
+042,Banbury-Don Mills,19,0,0,0,,
+041,Bridle Path-Sunnybrook-York Mills,11,0,0,0,,
+040,St.Andrew-Windfields,4,0,0,0,,
+039,Bedford Park-Nortown,4,1,1,1,100.0,100.0
+038,Lansing-Westgate,7,0,0,0,,
+037,Willowdale West,0,0,0,0,,
+036,Newtonbrook West,5,0,0,0,,
+035,Westminster-Branson,1,0,0,0,,
+034,Bathurst Manor,3,0,0,0,,
+033,Clanton Park,12,0,0,0,,
+032,Englemount-Lawrence,1,0,0,0,,
+031,Yorkdale-Glen Park,10,0,0,0,,
+030,Brookhaven-Amesbury,2,0,0,0,,
+029,Maple Leaf,5,0,0,0,,
+028,Rustic,5,0,0,0,,
+027,York University Heights,24,0,0,0,,
+025,Glenfield-Jane Heights,21,0,0,0,,
+057,Broadview North,8,3,0,0,0.0,0.0
+056,Leaside-Bennington,26,1,0,0,0.0,0.0
+055,Thorncliffe Park,6,0,0,0,,
+054,O'Connor-Parkview,18,0,0,0,,
+053,Henry Farm,6,0,0,0,,
+052,Bayview Village,18,0,0,0,,
+050,Newtonbrook East,5,0,0,0,,
+049,Bayview Woods-Steeles,6,0,0,0,,
+048,Hillcrest Village,3,0,0,0,,
+020,Alderwood,12,0,0,0,,
+019,Long Branch,4,0,0,0,,
+018,New Toronto,5,0,0,0,,
+016,Stonegate-Queensway,28,10,1,0,10.0,0.0
+015,Kingsway South,10,0,0,0,,
+013,Etobicoke West Mall,4,0,0,0,,
+012,Markland Wood,4,0,0,0,,
+011,Eringate-Centennial-West Deane,6,1,0,0,0.0,0.0
+010,Princess-Rosethorn,4,0,0,0,,
+009,Edenbridge-Humber Valley,6,0,0,0,,
+008,Humber Heights-Westmount,0,0,0,0,,
+007,Willowridge-Martingrove-Richview,4,0,0,0,,
+006,Kingsview Village-The Westway,0,0,0,0,,
+005,Elms-Old Rexdale,13,0,0,0,,
+004,Rexdale-Kipling,2,0,0,0,,
+003,Thistletown-Beaumond Heights,19,0,0,0,,
+002,Mount Olive-Silverstone-Jamestown,7,0,0,0,,
+001,West Humber-Clairville,27,0,0,0,,
+024,Black Creek,5,0,0,0,,
+023,Pelmo Park-Humberlea,5,0,0,0,,
+022,Humbermede,13,0,0,0,,
+021,Humber Summit,5,0,0,0,,

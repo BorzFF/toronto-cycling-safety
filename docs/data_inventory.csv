@@ -1,0 +1,6 @@
+filename,dataset_id,resource_id,size_bytes,sha256,status
+cycling_network.gpkg,abbe5ee3-e249-4f86-a219-f0022eaddcc9,8cacb2f1-f58e-473d-b5ae-bb0573029b64,1544192,ef609f1debe7eb5edbcf6c05e064513b002bea8d63792b534057ce89ce7c6268,Downloaded
+traffic_collisions.gpkg,ec53f7b2-769b-4914-91fe-a37ee27a90b3,dea321e6-a63e-4703-b961-23b29ffdd4d0,224989184,d3329c9bd140da6517bb89cdcfb473631da42aa56a7f4761005aef7c624ce2f2,Downloaded
+ksi_collisions.gpkg,73a8e475-9683-42e1-ac06-b8690dcba062,5b0b1d91-16e1-4321-b941-ff2bf3229e61,12296192,0d96184ea7f39c76051c40dbdeee304143c980906599f7a0bc7a53e435ca77f9,Downloaded
+tmc_summary.csv,811c4c10-7e5d-4c76-8d42-dab4e31c8265,d5999173-dd33-4156-a5c7-bbbf2d2763b8,1538316,0ce598ba755a1f8c7832f049d0df430aaaedad74ec00d36708cf343a597cc14e,Downloaded
+neighbourhoods.gpkg,fc443770-ef0a-4025-9c2c-2cb558bfab00,bbd28fd8-73dc-4bf9-a310-e4c347230549,987136,b03faac6819f6307ebc2dd27af583e100c9063032db97e5d9e1bf550e94f3ac1,Downloaded
